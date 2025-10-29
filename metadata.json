@@ -1,0 +1,5 @@
+{
+  "name": "Arul & Sri AI Tools",
+  "description": "An application with three AI tools: a Comment Reply Generator, a Text-to-Speech converter, and an Audio Silence Detector.",
+  "requestFramePermissions": []
+}
